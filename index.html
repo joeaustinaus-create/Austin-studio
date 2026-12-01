@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Austin Studio – Professional Websites for Your Business</title>
-<meta name="description" content="Modern, affordable and responsive websites for local businesses, starting at ₹4,000.">
+<meta name="description" content="Modern, affordable and responsive websites for local businesses, starting at ₹3,000.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#070913;--surface:#0d1224;--card:#0a0e1c;--line:#1f3a52;--text:#f0f6ff;--muted:#b4c2dc;--hint:#8a9bb8;--accent:#22d3ee;--ink:#04131a;--chip:#122b3b;--glow:0 0 11px rgba(34,211,238,.35);--err:#f87171}
+:root{--bg:#fff;--surface:#f3f3fe;--card:#fff;--line:#c3c6d7;--text:#191b23;--muted:#434655;--hint:#737686;--accent:#004ac6;--ink:#fff;--chip:#dbe1ff;--glow:0 1px 1px rgba(0,0,0,.05);--err:#dc2626}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{font-family:'Manrope',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased}
@@ -24,12 +24,12 @@ h3{font-size:20px;line-height:28px;font-weight:600}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:10px;font:600 15px/20px 'Manrope',sans-serif;border:1px solid transparent;cursor:pointer;transition:.2s}
 .btn-primary{background:var(--accent);color:var(--ink);box-shadow:var(--glow)}
 .btn-primary:hover{filter:brightness(1.1)}
-.btn-ghost{background:var(--surface);color:var(--accent);border-color:rgba(34,211,238,.5)}
+.btn-ghost{background:#fff;color:var(--accent);border-color:var(--line)}.price .btn-ghost{background:var(--surface)}
 .btn-ghost:hover{background:var(--chip)}
 .btn[disabled]{opacity:.6;cursor:not-allowed}
 svg{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 /* header */
-header{position:sticky;top:0;z-index:50;background:rgba(7,9,19,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav{height:80px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:600}
 .logo i{width:36px;height:36px;border-radius:10px;background:var(--accent);color:var(--ink);display:grid;place-items:center;font-style:normal;box-shadow:var(--glow)}
@@ -37,27 +37,24 @@ header{position:sticky;top:0;z-index:50;background:rgba(7,9,19,.95);backdrop-fil
 .links a:hover{color:var(--accent)}
 .nav .btn{padding:10px 20px}
 /* hero */
-.mock.hero-art{padding:0;overflow:hidden;background:#fff;border:1px solid rgba(34,211,238,.35);box-shadow:0 18px 55px rgba(34,211,238,.12);}
-.mock.hero-art img{display:block;width:100%;height:auto;object-fit:contain;border-radius:19px;}
-
-.hero{background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.14),transparent 45%),radial-gradient(circle at 15% 75%,rgba(129,140,248,.1),transparent 45%),var(--bg);border-bottom:1px solid rgba(31,58,82,.6);padding:96px 0}
+.hero{background:linear-gradient(#f3f3fe,#fff);padding:96px 0}
 .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .hero .copy{display:grid;gap:24px;justify-items:start}
-.pill{display:inline-flex;align-items:center;gap:8px;background:var(--chip);border:1px solid rgba(34,211,238,.4);color:#67e8f9;border-radius:999px;padding:7px 17px;font-size:14px;font-weight:500}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--chip);color:#182d63;border-radius:999px;padding:6px 16px;font-size:14px;font-weight:500}
 .hero p.lead{font-size:18px;line-height:28px;max-width:600px}
 .row{display:flex;flex-wrap:wrap;gap:16px;padding-top:8px}
-.mock{background:var(--surface);border:1px solid rgba(34,211,238,.4);border-radius:20px;padding:17px;box-shadow:0 0 16px rgba(34,211,238,.14)}
-.mock .scr{aspect-ratio:4/3;border-radius:16px;background:linear-gradient(135deg,#0a0e1c,#122b3b);position:relative;overflow:hidden;display:grid;place-items:center}
-.mock .bar{position:absolute;top:0;left:0;right:0;height:28px;background:rgba(7,9,19,.7);display:flex;gap:6px;align-items:center;padding:0 12px}
+.mock{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:17px;box-shadow:0 4px 6px -1px rgba(0,0,0,.1)}
+.mock .scr{aspect-ratio:4/3;border-radius:16px;background:linear-gradient(135deg,#fff,#dbe1ff);position:relative;overflow:hidden;display:grid;place-items:center}
+.mock .bar{position:absolute;top:0;left:0;right:0;height:28px;background:rgba(0,0,0,.06);display:flex;gap:6px;align-items:center;padding:0 12px}
 .mock .bar b{width:8px;height:8px;border-radius:50%;background:var(--line)}
 .mock .ph{position:absolute;right:6%;bottom:8%;width:22%;aspect-ratio:9/18;border:2px solid var(--accent);border-radius:14px;background:var(--bg)}
-.mock .ln{position:absolute;left:8%;height:10px;border-radius:5px;background:rgba(34,211,238,.25)}
+.mock .ln{position:absolute;left:8%;height:10px;border-radius:5px;background:rgba(0,74,198,.2)}
 /* cards */
 .grid{display:grid;gap:24px}
 .g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:25px;display:flex;flex-direction:column;gap:12px}
 .card p{color:var(--muted)}
-.ico{width:48px;height:48px;border-radius:10px;background:var(--chip);border:1px solid rgba(34,211,238,.3);color:var(--accent);display:grid;place-items:center;font-size:24px}
+.ico{width:48px;height:48px;border-radius:10px;background:var(--chip);color:var(--accent);display:grid;place-items:center;font-size:24px}
 .alt{background:var(--surface)}
 .steps .card{background:var(--surface)}
 .step-top{display:flex;justify-content:space-between;align-items:center}
@@ -65,10 +62,10 @@ header{position:sticky;top:0;z-index:50;background:rgba(7,9,19,.95);backdrop-fil
 .step-top span{color:var(--accent);font-size:12px;font-weight:600;letter-spacing:.25px}
 /* pricing */
 .price{border-radius:20px;padding:33px;gap:24px;justify-content:space-between}
-.price.hot{border:2px solid var(--accent);box-shadow:0 0 16px rgba(34,211,238,.14);padding:32px}
+.price.hot{border:2px solid var(--accent);box-shadow:0 4px 6px -1px rgba(0,0,0,.1);padding:32px}
 .price header{all:unset;display:grid;gap:8px;border-bottom:1px solid var(--line);padding-bottom:25px}
 .price .top{display:flex;justify-content:space-between;align-items:center}
-.badge{background:#0e7490;color:#ecfeff;font-size:12px;font-weight:600;padding:4px 12px;border-radius:999px}
+.badge{background:#2563eb;color:#eeefff;font-size:12px;font-weight:600;padding:4px 12px;border-radius:999px}
 .amt{color:var(--accent);font-size:36px;line-height:44px;font-weight:700;letter-spacing:-.25px}
 .price ul{list-style:none;display:grid;gap:14px;margin-bottom:auto}
 .price li{display:flex;gap:12px;align-items:center}
@@ -82,15 +79,15 @@ form{background:var(--card);border:1px solid var(--line);border-radius:20px;padd
 label{display:grid;gap:6px;font-size:14px;font-weight:500}
 input,select,textarea{width:100%;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px 15px;font:400 16px 'Manrope',sans-serif;outline:0;transition:.2s}
 input::placeholder,textarea::placeholder{color:var(--hint)}
-input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(34,211,238,.15)}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(0,74,198,.15)}
 select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='%238a9bb8' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
 textarea{min-height:118px;resize:vertical}
 .hp{position:absolute;left:-9999px;opacity:0;height:0}
 .msg{display:none;padding:12px 16px;border-radius:10px;font-size:14px;font-weight:500}
-.msg.ok{display:block;background:rgba(34,211,238,.12);border:1px solid rgba(34,211,238,.4);color:#67e8f9}
+.msg.ok{display:block;background:#e8f0ff;border:1px solid #bcd0ff;color:#004ac6}
 .msg.bad{display:block;background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.4);color:var(--err)}
 /* contact */
-.cta{background:var(--card);border:1px solid rgba(34,211,238,.35);border-radius:20px;box-shadow:0 0 16px rgba(34,211,238,.14);padding:49px;display:grid;grid-template-columns:5fr 7fr;gap:32px;align-items:center}
+.cta{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--glow);padding:49px;display:grid;grid-template-columns:5fr 7fr;gap:32px;align-items:center}
 .cta .copy{display:grid;gap:12px;justify-items:start}
 .cta .links3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .cta .links3 a{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:21px;display:grid;gap:8px;align-content:start;transition:.2s;word-break:break-word}
@@ -124,7 +121,7 @@ footer{background:var(--card);border-top:1px solid var(--line);padding:57px 0 56
   <section class="hero" id="home">
     <div class="wrap">
       <div class="copy">
-        <span class="pill"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>Websites Starting at ₹4,000</span>
+        <span class="pill"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>Websites Starting at ₹3,000</span>
         <h1>Professional Websites<br>for Your Business.</h1>
         <p class="lead">We create modern, affordable and responsive websites that help your business build an online presence and reach more customers.</p>
         <div class="row">
@@ -132,8 +129,15 @@ footer{background:var(--card);border-top:1px solid var(--line);padding:57px 0 56
           <a href="#pricing" class="btn btn-ghost">View Pricing</a>
         </div>
       </div>
-      <div class="mock hero-art">
-        <img src="website-agency-hero.png" alt="Laptop and mobile mockups showing modern website designs, with web development icons" loading="eager">
+      <div class="mock" aria-hidden="true">
+        <div class="scr">
+          <div class="bar"><b></b><b></b><b></b></div>
+          <div class="ln" style="top:25%;width:40%;height:18px"></div>
+          <div class="ln" style="top:38%;width:55%"></div>
+          <div class="ln" style="top:46%;width:45%"></div>
+          <div class="ln" style="top:58%;width:22%;height:28px;background:var(--accent);opacity:.8"></div>
+          <div class="ph"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -152,7 +156,7 @@ footer{background:var(--card);border-top:1px solid var(--line);padding:57px 0 56
     </div>
   </section>
 
-  <section class="steps" style="border-top:1px solid rgba(31,58,82,.4)">
+  <section class="steps">
     <div class="wrap">
       <div class="head"><h2>Get Your Website in 4 Simple Steps</h2><p class="lead">From your first message to a live website, our process stays clear and straightforward.</p></div>
       <div class="grid g4" id="steps"></div>
@@ -184,9 +188,9 @@ footer{background:var(--card);border-top:1px solid var(--line);padding:57px 0 56
         </div>
         <label>Budget Range *
           <select name="budget" id="budget" required>
-            <option>Starter Package — ₹4,000</option>
-            <option selected>Standard Package — ₹6,000</option>
-            <option>Premium Package — ₹10,000</option>
+            <option>Starter Package — ₹3,000</option>
+            <option selected>Standard Package — ₹5,000</option>
+            <option>Premium Package — ₹8,000</option>
           </select>
         </label>
         <label>Website Description *<textarea name="description" placeholder="Briefly describe the pages, features, or goals you have in mind for your website..." required maxlength="3000"></textarea></label>
@@ -203,13 +207,13 @@ footer{background:var(--card);border-top:1px solid var(--line);padding:57px 0 56
       <div class="cta">
         <div class="copy">
           <h2>Ready to Start<br>Your Website?</h2>
-          <p class="lead">Reach out directly on WhatsApp, send us an email, or follow our latest work on Instagram.</p>
+          <p class="lead">Reach out directly on WhatsApp, send us an email, or give us a call to discuss your project.</p>
           <a href="#enquiry" class="btn btn-primary" style="margin-top:8px">Get Your Website</a>
         </div>
         <div class="links3">
           <a href="https://wa.me/917598588654" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg><b>WhatsApp</b><small>+91 75985 88654</small></a>
           <a href="mailto:joeaustin.aus@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><b>Email Us</b><small>joeaustin.aus@gmail.com</small></a>
-          <a href="https://instagram.com/axtiinn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><b>Instagram</b><small>@axtiinn</small></a>
+          <a href="tel:+917598588654"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><b>Direct Call</b><small>+91 75985 88654</small></a>
         </div>
       </div>
     </div>
@@ -222,7 +226,7 @@ footer{background:var(--card);border-top:1px solid var(--line);padding:57px 0 56
       <div><a href="#home" class="logo"><i style="width:32px;height:32px;font-size:16px">A</i>Austin Studio</a><p>Building modern websites for businesses and ideas. Affordable, responsive, and built to help you grow online.</p></div>
       <div><h4>Navigation</h4><ul><li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#contact">Contact</a></li></ul></div>
       <div><h4>Services</h4><ul><li>Business Website</li><li>Portfolio Website</li><li>Restaurant Website</li><li>E-Commerce Website</li></ul></div>
-      <div><h4>Contact Details</h4><ul><li>WhatsApp: +91 75985 88654</li><li>Email: joeaustin.aus@gmail.com</li><li>Instagram: @axtiinn</li></ul></div>
+      <div><h4>Contact Details</h4><ul><li>WhatsApp: +91 75985 88654</li><li>Email: joeaustin.aus@gmail.com</li><li>Hours: Mon – Sat, 9 AM – 7 PM IST</li></ul></div>
     </div>
     <div class="copy-r"><span>© 2026 Austin Studio. All rights reserved.</span><span>Building modern websites for businesses and ideas.</span></div>
   </div>
@@ -262,9 +266,9 @@ $('svc').innerHTML = [
 ].map(([i,t,d]) => `<article class="card"><div class="ico">${svg(i)}</div><div><h3>${t}</h3><p>${d}</p></div></article>`).join('');
 
 const plans = [
-  {n:'Starter Package',p:'₹4,000',d:'Ideal for shops, freelancers, and new local businesses.',f:['One-page website','Mobile responsive','4–5 sections','Contact details','WhatsApp button']},
-  {n:'Standard Package',p:'₹6,000',d:'Best for growing businesses, restaurants, and clinics.',hot:1,f:['Up to 4 pages','Custom design','Mobile responsive','Services section','Contact form','WhatsApp integration']},
-  {n:'Premium Package',p:'₹10,000',d:'Complete multi-page presence for startups and established brands.',f:['Up to 6–8 pages','Premium website design','Gallery or portfolio','Contact form','Animations','WhatsApp integration','Custom sections']}
+  {n:'Starter Package',p:'₹3,000',d:'Ideal for shops, freelancers, and new local businesses.',f:['Single-page website (4–5 key sections)','Mobile & tablet responsive layout','Clear business & service overview','Contact details & location info','Direct WhatsApp chat button']},
+  {n:'Standard Package',p:'₹5,000',d:'Best for growing businesses, restaurants, and clinics.',hot:1,f:['Multi-page website (up to 4 pages)','Custom design tailored to your brand','Mobile, tablet & desktop responsive','Dedicated services & about sections','Customer enquiry & contact form','Direct WhatsApp chat integration']},
+  {n:'Premium Package',p:'₹8,000',d:'Complete multi-page presence for startups and established brands.',f:['Full multi-page website (6–8 pages)','Bespoke modern agency design','Interactive photo gallery or portfolio','Lead-capture enquiry & contact forms','Smooth transitions & UI polish','Direct WhatsApp chat integration','Custom sections built for your goals']}
 ];
 $('plans').innerHTML = plans.map(x => `
 <article class="card price${x.hot?' hot':''}">
@@ -284,7 +288,7 @@ $('steps').innerHTML = [
 ].map(([i,t,d],n) => `<article class="card"><div class="step-top"><div class="ico">${svg(i)}</div><span>Step ${n+1}</span></div><div><h3>${t}</h3><p>${d}</p></div></article>`).join('');
 
 $('why').innerHTML = [
-  ['tag','Affordable Pricing','Websites starting at ₹4,000.'],
+  ['tag','Affordable Pricing','Websites starting at ₹3,000.'],
   ['spark','Modern Design','Attractive and professional websites.'],
   ['phone','Mobile Friendly','Works on mobile, tablet and desktop.'],
   ['headset','Direct Support','Contact us directly throughout the project.'],
