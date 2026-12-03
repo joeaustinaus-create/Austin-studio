@@ -103,7 +103,7 @@
     .hero-lead { font-size: 17px; color: var(--slate-600); line-height: 1.65; max-width: 540px; margin-bottom: 28px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
     .hero-foot { padding-top: 16px; border-top: 1px solid var(--slate-100); display: flex; flex-wrap: wrap; gap: 8px 12px; font-size: 13px; color: var(--slate-500); }
-    .hero-frame { border-radius: 16px; border: 1px solid var(--slate-200); overflow: hidden; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08); background: #fff; }
+    .hero-frame { border-radius: 16px; border: 1px solid var(--slate-200); overflow: hidden; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08); background: var(--slate-100); }
     .hero-frame img { width: 100%; height: auto; object-fit: contain; }
 
     /* Services */
@@ -286,7 +286,7 @@
         </div>
       </div>
       <div class="hero-frame">
-        <img src="./images/hero_original_emerald.jpg" alt="Austin Studio website design and development showcase" />
+        <img src="images/hero.jpg" alt="Austin Studio website design and development showcase" />
       </div>
     </div>
   </section>
@@ -339,7 +339,7 @@
     <div class="form-wrap">
       <div class="form-head">
         <div class="kicker">Project Enquiry</div>
-        <h2>Let's Create Your Website</h2>
+        <h2>Let&#39;s Create Your Website</h2>
         <p>Fill out the form below and tell us about your business and website requirements.</p>
       </div>
       <form id="enquiryForm" class="enquiry-form" novalidate>
@@ -477,16 +477,48 @@ const arrow = '<svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6
 const $ = (id) => document.getElementById(id);
 
 const services = [
-  { n:"01", t:"Business Website", d:"Build a credible online presence for your company, clinic, or local storefront with clear service pages and direct customer enquiry paths.", del:"Service overview · Location & map · WhatsApp enquiry", img:"./images/service_business_site.jpg", span:"span-7" },
-  { n:"02", t:"Portfolio Website", d:"Showcase your work, credentials, and case studies with clean editorial layouts built for independent consultants, architects, and creators.", del:"Project gallery · Bio & credentials · Contact form", img:"./images/service_portfolio_site.jpg", span:"span-5" },
-  { n:"03", t:"Restaurant Website", d:"Present structured menus, chef specials, dining hours, and table booking or direct order links designed for quick mobile browsing.", del:"Digital menu · Opening hours · Direct booking link", img:"./images/service_restaurant_site.jpg", span:"span-5" },
-  { n:"04", t:"E-Commerce Website", d:"Display product catalogs with organized categories, clear pricing, and streamlined customer ordering flows built for local and regional retail.", del:"Product catalog · Category filters · Order enquiry", img:"./images/service_ecommerce_site.jpg", span:"span-7" }
+  {
+    n: "01",
+    t: "Business Website",
+    d: "Build a credible online presence for your company, clinic, or local storefront with clear service pages and direct customer enquiry paths.",
+    del: "Service overview · Location & map · WhatsApp enquiry",
+    img: "images/business-website.jpg",
+    alt: "Laptop and tablet displaying a structured emerald and slate business website layout",
+    span: "span-7"
+  },
+  {
+    n: "02",
+    t: "Portfolio Website",
+    d: "Showcase your work, credentials, and case studies with clean editorial layouts built for independent consultants, architects, and creators.",
+    del: "Project gallery · Bio & credentials · Contact form",
+    img: "images/portfolio-website.jpg",
+    alt: "Desktop display presenting a minimalist architectural portfolio gallery in slate and emerald",
+    span: "span-5"
+  },
+  {
+    n: "03",
+    t: "Restaurant Website",
+    d: "Present structured menus, chef specials, dining hours, and table booking or direct order links designed for quick mobile browsing.",
+    del: "Digital menu · Opening hours · Direct booking link",
+    img: "images/restaurant-website.jpg",
+    alt: "Tablet on a dining table displaying a clean emerald and white restaurant menu website",
+    span: "span-5"
+  },
+  {
+    n: "04",
+    t: "E-Commerce Website",
+    d: "Display product catalogs with organized categories, clear pricing, and streamlined customer ordering flows built for local and regional retail.",
+    del: "Product catalog · Category filters · Order enquiry",
+    img: "images/ecommerce-website.jpg",
+    alt: "Laptop displaying an online retail storefront beside packaged craft goods on a slate counter",
+    span: "span-7"
+  }
 ];
 
 $("svcGrid").innerHTML = services.map((s) => `
   <article class="svc-card ${s.span}">
     <div>
-      <div class="svc-img"><img src="${s.img}" alt="${s.t} preview" loading="lazy" /></div>
+      <div class="svc-img"><img src="${s.img}" alt="${s.alt}" loading="lazy" /></div>
       <div class="svc-body">
         <div class="svc-top"><span class="svc-num tabular">${s.n}.</span><span class="svc-deliv">${s.del}</span></div>
         <h3>${s.t}</h3>
@@ -500,9 +532,9 @@ $("svcGrid").innerHTML = services.map((s) => `
 `).join("");
 
 const plans = [
-  { n:"Starter Package", p:"₹3,000", d:"Ideal for shops, freelancers, and new local businesses.", f:["Single-page website (4–5 key sections)","Mobile & tablet responsive layout","Clear business & service overview","Contact details & location info","Direct WhatsApp chat button"] },
-  { n:"Standard Package", p:"₹5,000", d:"Best for growing businesses, restaurants, and clinics.", hot:true, f:["Multi-page website (up to 4 pages)","Custom design tailored to your brand","Mobile, tablet & desktop responsive","Dedicated services & about sections","Customer enquiry & contact form","Direct WhatsApp chat integration"] },
-  { n:"Premium Package", p:"₹8,000", d:"Complete multi-page presence for startups and established brands.", f:["Full multi-page website (6–8 pages)","Bespoke modern agency design","Interactive photo gallery or portfolio","Lead-capture enquiry & contact forms","Smooth transitions & UI polish","Direct WhatsApp chat integration","Custom sections built for your goals"] }
+  { n: "Starter Package", p: "₹3,000", d: "Ideal for shops, freelancers, and new local businesses.", f: ["Single-page website (4–5 key sections)", "Mobile & tablet responsive layout", "Clear business & service overview", "Contact details & location info", "Direct WhatsApp chat button"] },
+  { n: "Standard Package", p: "₹5,000", d: "Best for growing businesses, restaurants, and clinics.", hot: true, f: ["Multi-page website (up to 4 pages)", "Custom design tailored to your brand", "Mobile, tablet & desktop responsive", "Dedicated services & about sections", "Customer enquiry & contact form", "Direct WhatsApp chat integration"] },
+  { n: "Premium Package", p: "₹8,000", d: "Complete multi-page presence for startups and established brands.", f: ["Full multi-page website (6–8 pages)", "Bespoke modern agency design", "Interactive photo gallery or portfolio", "Lead-capture enquiry & contact forms", "Smooth transitions & UI polish", "Direct WhatsApp chat integration", "Custom sections built for your goals"] }
 ];
 
 $("plansGrid").innerHTML = plans.map((x) => `
@@ -520,25 +552,25 @@ $("plansGrid").innerHTML = plans.map((x) => `
 `).join("");
 
 $("stepsGrid").innerHTML = [
-  ["chat","Share Your Needs","Tell us about your business, audience, and website goals."],
-  ["pkg","Choose Your Package","Select a transparent one-time package aligned with your budget."],
-  ["code","Website Development","We design, structure, and build your responsive site with clean code."],
-  ["rocket","Launch Your Website","Review the final build and take your business live online."]
-].map(([i,t,d], idx) => `
+  ["chat", "Share Your Needs", "Tell us about your business, audience, and website goals."],
+  ["pkg", "Choose Your Package", "Select a transparent one-time package aligned with your budget."],
+  ["code", "Website Development", "We design, structure, and build your responsive site with clean code."],
+  ["rocket", "Launch Your Website", "Review the final build and take your business live online."]
+].map(([i, t, d], idx) => `
   <article class="step-card">
-    <div class="step-top"><span class="step-ico">${svg(i)}</span><span class="step-num tabular">Step 0${idx+1}</span></div>
+    <div class="step-top"><span class="step-ico">${svg(i)}</span><span class="step-num tabular">Step 0${idx + 1}</span></div>
     <div><h3>${t}</h3><p>${d}</p></div>
   </article>
 `).join("");
 
 $("whyGrid").innerHTML = [
-  ["tag","Affordable Pricing","Transparent one-time packages starting at ₹3,000 with zero recurring surprise fees."],
-  ["spark","Modern Design","Clean typography, structured layouts, and visual hierarchy tailored to your industry."],
-  ["phone","Mobile Friendly","Tested across smartphones, tablets, and wide desktop screens for effortless reading."],
-  ["headset","Direct Support","Communicate directly via WhatsApp, email, or phone throughout your entire project."],
-  ["edit","Website Modification","Update layouts, refresh copy, or add new sections cleanly to your existing website."],
-  ["lock","Secure Websites Creation","Built with clean semantic markup, SSL-ready configuration, and reliable form handling."]
-].map(([i,t,d]) => `
+  ["tag", "Affordable Pricing", "Transparent one-time packages starting at ₹3,000 with zero recurring surprise fees."],
+  ["spark", "Modern Design", "Clean typography, structured layouts, and visual hierarchy tailored to your industry."],
+  ["phone", "Mobile Friendly", "Tested across smartphones, tablets, and wide desktop screens for effortless reading."],
+  ["headset", "Direct Support", "Communicate directly via WhatsApp, email, or phone throughout your entire project."],
+  ["edit", "Website Modification", "Update layouts, refresh copy, or add new sections cleanly to your existing website."],
+  ["lock", "Secure Websites Creation", "Built with clean semantic markup, SSL-ready configuration, and reliable form handling."]
+].map(([i, t, d]) => `
   <article class="why-card">
     <span class="why-ico">${svg(i)}</span>
     <div><h3>${t}</h3><p>${d}</p></div>
@@ -579,7 +611,7 @@ function showMsg(type, text) {
 form.addEventListener("submit", async (e) => {
   e.preventDefault();
   const d = Object.fromEntries(new FormData(form).entries());
-  for (const k of ["fullName","businessName","phone","email","category","description"]) {
+  for (const k of ["fullName", "businessName", "phone", "email", "category", "description"]) {
     if (!String(d[k] || "").trim()) return showMsg("bad", "Please fill in all required fields.");
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(d.email).trim())) return showMsg("bad", "Please enter a valid email address.");
